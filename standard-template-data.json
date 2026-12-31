@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.4.0",
-    "generatedAt": "2026-12-31T01:51:25.382021349Z",
+    "version": "1.5.0",
+    "generatedAt": "2026-12-31T02:15:59.628473085Z",
     "templateType": "trip_g",
     "propertyId": "01a29b96-4c38-7858-8c1b-6db8fb2e51aa",
     "homepageId": "01a20671-fbf2-7dfa-b6a0-f7483a2b29fd"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실하실 경우 펜션으로 미리 연락 부탁드립니다.",
-    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실하실 경우 펜션으로 미리 연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 14세 이상\n- 아동: 24개월 이상~14세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 영유아 기준인원 포함 / 최대인원 초과불가\n※ 현장결제\n\n[개별바베큐]\n- 바비큐 형태: 숯+그릴\n- 이용 장소: 개별 테라스\n- 이용 객실: 전 객실\n- 요금: 2인 기준 20,000원 / 1인 추가 시 5,000원 (1박 기준/현장 결제)\n- 신청 시간: 15:00~20:00\n- 동계 시 이용 가능\n- 우천 시 이용 가능\n※ 이용은 15시부터 제한 없이 자유롭게 가능합니다.\n※ 개인이 가져오는 숯, 그릴, 장작, 전기그릴, 난로 등 반입 불가\n※ 22:00 이후의 바비큐장 이용 및 고성방가는 타 객실 손님을 위하여 금하오니 양해 바랍니다.\n\n[공용수영장]\n- 이용 객실: 전 객실\n- 운영 기간: 27년 6월 20일 ~ 9월 12일\n- 이용 시간: 15:00~21:00\n- 이용 복장: 수영복, 래시가드\n- 온도: 냉수\n※ 청소 시간: 10:00~12:00\n※ 12세 이하 보호자 동반\n※ 음식물 반입 금지, 반려동물 출입 금지, 다이빙 금지\n※ 수영장 및 펜션에서 고객의 부주의로 일어난 안전사고에 대해서는 책임지지 않습니다.\n\n[개별수영장]\n- 운영 기간: 사계절 (6/1~9/30까지 온수 사용 불가, 냉수만 가능)\n- 이용 객실: 소망\n- 이용 요금: 무료\n- 이용 시간: 입실 후 ~ 00:00\n- 이용 복장: 수영복, 래시가드\n- 우천 시 이용 가능\n※ 소망 객실의 개별 수영장에는 안전사고 예방 및 시설 관리를 위해 CCTV가 설치되어 있습니다.\n※ 동계 시 이용 가능\n※ 온도: 30~33도 (10월~4월)\n※ 소망방 성수기 7~8월에는 온수 운영을 하지 않습니다.\n※ 날씨에 따라 물 온도가 변경될 수 있습니다.\n※ 12세 이하 아동 보호자 동반하에 이용하셔야 합니다.\n※ 음식물 반입 금지, 반려동물 출입 금지, 다이빙을 금지합니다. 반려동물 입수 시 상수도 비용이 청구됩니다.\n※ 수영장 및 펜션에서 고객의 부주의로 일어난 안전사고에 대해서는 책임지지 않습니다.\n\n[애견동반]\n- 요금: 8kg 미만 1마리당 20,000원 (1박 기준/현장 결제)\n- 이용 객실: 전 객실\n- 제한 무게: 8kg 미만 (대형견 입실 불가)\n- 애견 비품: 밥그릇, 기저귀 제공\n- 제한 마릿수: 제한 없음\n※ 애견 동반 시 펜션 사전 문의 필수\n※ 마킹이 심한 반려견은 매너 벨트 착용을 부탁드립니다.\n\n[조식 서비스]\n- 이용 장소: 휴게실\n- 이용 요금: 무료\n- 이용 시간: ~11:00\n- 커피, 시리얼, 토스트+딸기잼, 컵라면\n※ 신청 시간 따로 없이 자유롭게 이용하시면 됩니다.\n\n[부대시설]\n[애견운동장]\n- 보유\n\n[갯벌 체험]\n- 장화, 호미 바구니 대여 가능 (유료 체험장 업체에서 제공)\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 소화기 보유\n- 상비약 보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인계정 필요\n- OTT , 디즈니+, 티빙 이용 가능\n※ OTT 개인계정 필요\n\n[주변관광지]\n- 황도 도보 5분\n- 노을길 (태안해변길 5코스) 차량 13분\n- 태안군 별하늘공원 차량 15분\n- 네이처월드 차량 17분\n- 두여 전망대 차량 26분\n- 노을 지는 갯마을 차량 49분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 최대 14대 주차가능\n- 위치: 펜션 바로 앞\n- 전기차 충전기 이용 불가\n\n[교통편]\n[승용차 이용 시]\n- 내비에 아래 주소를 검색하시면 됩니다.\n- 지번 주소 : 충남 태안군 안면읍 황도리 5-34\n- 도로명 주소 : 충남 태안군 안면읍 풍어제길 65-1\n\n[대중교통 이용 시]\n- 태안공영버스터미널 정류장 농어촌 1000, 10001, 1002번 승차 안면대교, 연육교 정류장 하차 농어촌 748번 환승 황도-2 정류장 하차 도보 294m 이동 (약 4분) 태안 안면도 황도 일마레 애견동반 펜션 도착",
+    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실하실 경우 펜션으로 미리 연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 14세 이상\n- 아동: 24개월 이상~14세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 10,000원, 유아 무료\n(1박기준/현장결제)\n※ 영유아 기준인원 포함 / 최대인원 초과불가\n※ 현장결제\n\n[개별바베큐]\n- 바비큐 형태: 숯+그릴\n- 이용 장소: 개별 테라스\n- 이용 객실: 전 객실\n- 요금: 2인 기준 20,000원 / 1인 추가 시 5,000원 (1박 기준/현장 결제)\n- 신청 시간: 15:00~20:00\n- 동계 시 이용 가능\n- 우천 시 이용 가능\n※ 이용은 15시부터 제한 없이 자유롭게 가능합니다.\n※ 개인이 가져오는 숯, 그릴, 장작, 전기그릴, 난로 등 반입 불가\n※ 22:00 이후의 바비큐장 이용 및 고성방가는 타 객실 손님을 위하여 금하오니 양해 바랍니다.\n\n[공용수영장]\n- 이용 객실: 전 객실\n- 운영 기간: 27년 6월 20일 ~ 9월 12일\n- 이용 시간: 15:00~21:00\n- 이용 복장: 수영복, 래시가드\n- 온도: 냉수\n※ 청소 시간: 10:00~12:00\n※ 12세 이하 보호자 동반\n※ 음식물 반입 금지, 반려동물 출입 금지, 다이빙 금지\n※ 수영장 및 펜션에서 고객의 부주의로 일어난 안전사고에 대해서는 책임지지 않습니다.\n\n[개별수영장]\n- 운영 기간: 사계절 (6/1~9/30까지 온수 사용 불가, 냉수만 가능)\n- 이용 객실: 소망\n- 이용 요금: 무료\n- 이용 시간: 입실 후 ~ 00:00\n- 이용 복장: 수영복, 래시가드\n- 우천 시 이용 가능\n※ 소망 객실의 개별 수영장에는 안전사고 예방 및 시설 관리를 위해 CCTV가 설치되어 있습니다.\n※ 동계 시 이용 가능\n※ 온도: 30~33도 (10월~4월)\n※ 소망방 성수기 7~8월에는 온수 운영을 하지 않습니다.\n※ 날씨에 따라 물 온도가 변경될 수 있습니다.\n※ 12세 이하 아동 보호자 동반하에 이용하셔야 합니다.\n※ 음식물 반입 금지, 반려동물 출입 금지, 다이빙을 금지합니다. 반려동물 입수 시 상수도 비용이 청구됩니다.\n※ 수영장 및 펜션에서 고객의 부주의로 일어난 안전사고에 대해서는 책임지지 않습니다.\n\n[애견동반]\n- 요금: 8kg 미만 1마리당 20,000원 (1박 기준/현장 결제)\n- 이용 객실: 전 객실\n- 제한 무게: 8kg 미만 (대형견 입실 불가)\n- 애견 비품: 밥그릇, 기저귀 제공\n- 제한 마릿수: 제한 없음\n※ 애견 동반 시 펜션 사전 문의 필수\n※ 마킹이 심한 반려견은 매너 벨트 착용을 부탁드립니다.\n\n[조식 서비스]\n- 이용 장소: 휴게실\n- 이용 요금: 무료\n- 이용 시간: ~11:00\n- 커피, 시리얼, 토스트+딸기잼, 컵라면\n※ 신청 시간 따로 없이 자유롭게 이용하시면 됩니다.\n\n[부대시설]\n[애견운동장]\n- 보유\n\n[갯벌 체험]\n- 장화, 호미 바구니 대여 가능 (유료 체험장 업체에서 제공)\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 소화기 보유\n- 상비약 보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인계정 필요\n- OTT , 디즈니+, 티빙 이용 가능\n※ OTT 개인계정 필요\n\n[주변관광지]\n- 황도 도보 5분\n- 노을길 (태안해변길 5코스) 차량 13분\n- 태안군 별하늘공원 차량 15분\n- 네이처월드 차량 17분\n- 두여 전망대 차량 26분\n- 노을 지는 갯마을 차량 49분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 최대 14대 주차가능\n- 위치: 펜션 바로 앞\n- 전기차 충전기 이용 불가\n\n[교통편]\n[승용차 이용 시]\n- 내비에 아래 주소를 검색하시면 됩니다.\n- 지번 주소 : 충남 태안군 안면읍 황도리 5-34\n- 도로명 주소 : 충남 태안군 안면읍 풍어제길 65-1\n\n[대중교통 이용 시]\n- 태안공영버스터미널 정류장 농어촌 1000, 10001, 1002번 승차 안면대교, 연육교 정류장 하차 농어촌 748번 환승 황도-2 정류장 하차 도보 294m 이동 (약 4분) 태안 안면도 황도 일마레 애견동반 펜션 도착",
     "reservationGuide": "",
     "province": "도/시",
     "city": "시/군/구",
@@ -70,7 +70,279 @@
       "commissionRate": 0,
       "securityDeposit": 0
     },
-    "facilities": [ ],
+    "facilities": [
+      {
+        "id": "01a29c56-7fe2-7408-8a4d-ceb58ca81afe",
+        "name": "애견동반",
+        "description": "",
+        "usageGuide": "- 요금: 8kg 미만 1마리당 20,000원 (1박 기준/현장 결제)\n- 이용 객실: 전 객실\n- 제한 무게: 8kg 미만 (대형견 입실 불가)\n- 애견 비품: 밥그릇, 기저귀 제공\n- 제한 마릿수: 제한 없음\n※ 애견 동반 시 펜션 사전 문의 필수\n※ 마킹이 심한 반려견은 매너 벨트 착용을 부탁드립니다.",
+        "displayOrder": 0,
+        "images": [
+          {
+            "id": "01a2c9df-04a4-7c15-9b7a-ab3afe859d34",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-7408-8a4d-ceb58ca81afe/main/1798683165026-xuz9qxjw1j.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-04aa-7c84-b9d4-7700f96a4d8e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-7408-8a4d-ceb58ca81afe/main/1798683165030-m7ru6hs6o1.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-0345-761e-aa42-1771637f9c61",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-7408-8a4d-ceb58ca81afe/main/1798683165065-6bqfec3lq0.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a29c56-7fe2-72eb-b885-81ac484c98e5",
+        "name": "개별수영장",
+        "description": "",
+        "usageGuide": "- 운영 기간: 사계절 (6/1~9/30까지 온수 사용 불가, 냉수만 가능)\n- 이용 객실: 소망\n- 이용 요금: 무료\n- 이용 시간: 입실 후 ~ 00:00\n- 이용 복장: 수영복, 래시가드\n- 우천 시 이용 가능\n※ 소망 객실의 개별 수영장에는 안전사고 예방 및 시설 관리를 위해 CCTV가 설치되어 있습니다.\n※ 동계 시 이용 가능\n※ 온도: 30~33도 (10월~4월)\n※ 소망방 성수기 7~8월에는 온수 운영을 하지 않습니다.\n※ 날씨에 따라 물 온도가 변경될 수 있습니다.\n※ 12세 이하 아동 보호자 동반하에 이용하셔야 합니다.\n※ 음식물 반입 금지, 반려동물 출입 금지, 다이빙을 금지합니다. 반려동물 입수 시 상수도 비용이 청구됩니다.\n※ 수영장 및 펜션에서 고객의 부주의로 일어난 안전사고에 대해서는 책임지지 않습니다.",
+        "displayOrder": 1,
+        "images": [
+          {
+            "id": "01a2c9df-07b8-7b53-b030-1a874ab53b25",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-72eb-b885-81ac484c98e5/main/1798683166121-kthgz75bvh.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-0770-77e2-b63c-2849f7a0add7",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-72eb-b885-81ac484c98e5/main/1798683166118-vadti0a64z.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-076c-7972-a7c8-8d76d4b75b30",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-72eb-b885-81ac484c98e5/main/1798683166121-b17g1x102a.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-0727-7415-ae2e-2e2cb99bdd3e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-72eb-b885-81ac484c98e5/main/1798683166115-qtf7x9y0n4.webp",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a29c56-7fe1-7d4c-b453-44992ad46905",
+        "name": "개별바베큐",
+        "description": "",
+        "usageGuide": "- 바비큐 형태: 숯+그릴\n- 이용 장소: 개별 테라스\n- 이용 객실: 전 객실\n- 요금: 2인 기준 20,000원 / 1인 추가 시 5,000원 (1박 기준/현장 결제)\n- 신청 시간: 15:00~20:00\n- 동계 시 이용 가능\n- 우천 시 이용 가능\n※ 이용은 15시부터 제한 없이 자유롭게 가능합니다.\n※ 개인이 가져오는 숯, 그릴, 장작, 전기그릴, 난로 등 반입 불가\n※ 22:00 이후의 바비큐장 이용 및 고성방가는 타 객실 손님을 위하여 금하오니 양해 바랍니다.",
+        "displayOrder": 2,
+        "images": [
+          {
+            "id": "01a2c9df-0a33-7fe9-bbec-aaf5b93f749e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe1-7d4c-b453-44992ad46905/main/1798683166865-8zo344nsra.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-0a53-7989-bcd8-629757c3cb78",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe1-7d4c-b453-44992ad46905/main/1798683166872-0zj788miow.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-0a08-7794-9204-275e535947b0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe1-7d4c-b453-44992ad46905/main/1798683166865-35hu2gxt1w.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a29c56-7fe2-71bc-a10b-b28482434a7d",
+        "name": "공용수영장",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전 객실\n- 운영 기간: 27년 6월 20일 ~ 9월 12일\n- 이용 시간: 15:00~21:00\n- 이용 복장: 수영복, 래시가드\n- 온도: 냉수\n※ 청소 시간: 10:00~12:00\n※ 12세 이하 보호자 동반\n※ 음식물 반입 금지, 반려동물 출입 금지, 다이빙 금지\n※ 수영장 및 펜션에서 고객의 부주의로 일어난 안전사고에 대해서는 책임지지 않습니다.",
+        "displayOrder": 3,
+        "images": [
+          {
+            "id": "01a2c9df-0d6c-72bc-ab83-889c12e09d0a",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-71bc-a10b-b28482434a7d/main/1798683167560-ava2siq8yd.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-0e4c-744c-92fa-c1365df044eb",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-71bc-a10b-b28482434a7d/main/1798683167548-1kjbkr3qdn.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-0e4a-7872-95a2-42ed91cddb12",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-71bc-a10b-b28482434a7d/main/1798683167548-s6sgt6j2g3.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-0ce6-7442-af13-f24080308e5c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-71bc-a10b-b28482434a7d/main/1798683167551-k1zsjceowu.webp",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a2bab0-f3a6-7e53-a55e-b6c11346798c",
+        "name": "조식 서비스",
+        "description": "",
+        "usageGuide": "- 이용 장소: 휴게실\n- 이용 요금: 무료\n- 이용 시간: ~11:00\n- 커피, 시리얼, 토스트+딸기잼, 컵라면\n※ 신청 시간 따로 없이 자유롭게 이용하시면 됩니다.",
+        "displayOrder": 4,
+        "images": [
+          {
+            "id": "01a2c9df-14a7-7665-8308-49543d593ae4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2bab0-f3a6-7e53-a55e-b6c11346798c/main/1798683169503-2ytewuhvcy.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-1460-7f2d-8252-3c0f170b9d06",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2bab0-f3a6-7e53-a55e-b6c11346798c/main/1798683169462-strsbpy702.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-15b4-7d40-9868-ad8d31f96580",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2bab0-f3a6-7e53-a55e-b6c11346798c/main/1798683169479-uj4byh47d6.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a29c56-7fe2-735b-b9ee-05c2c31db5d0",
+        "name": "부대시설",
+        "description": "",
+        "usageGuide": "[애견운동장]\n- 보유\n\n[갯벌 체험]\n- 장화, 호미 바구니 대여 가능 (유료 체험장 업체에서 제공)",
+        "displayOrder": 5,
+        "images": [
+          {
+            "id": "01a2c9df-10a6-7181-89bc-5772053473d8",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-735b-b9ee-05c2c31db5d0/main/1798683168511-q34uv5mwbg.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-11ce-70c5-bcdc-984e5999dcad",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-735b-b9ee-05c2c31db5d0/main/1798683168532-q7guwswkiz.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-1066-7695-b62e-b955c6e6e68c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-735b-b9ee-05c2c31db5d0/main/1798683168529-a2s7sdiv32.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-11b9-73ba-876d-5ea2500dc145",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-735b-b9ee-05c2c31db5d0/main/1798683168534-j83rvngtk6.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a29c56-7fe2-7380-8c6f-a6606e170af7",
+        "name": "편의 및 주변 시설",
+        "description": "",
+        "usageGuide": "- 와이파이 보유\n- 소화기 보유\n- 상비약 보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인계정 필요\n- OTT , 디즈니+, 티빙 이용 가능\n※ OTT 개인계정 필요\n\n[주변관광지]\n- 황도 도보 5분\n- 노을길 (태안해변길 5코스) 차량 13분\n- 태안군 별하늘공원 차량 15분\n- 네이처월드 차량 17분\n- 두여 전망대 차량 26분\n- 노을 지는 갯마을 차량 49분",
+        "displayOrder": 6,
+        "images": [
+          {
+            "id": "01a2c9df-1867-724d-ba7c-ac9d4e6f925c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-7380-8c6f-a6606e170af7/main/1798683170402-zgjpvxihei.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-1863-70f5-b94a-b53f6140bdbb",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-7380-8c6f-a6606e170af7/main/1798683170427-6488i4wh65.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-1826-7981-8bed-13e4dc4f2ce3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-7380-8c6f-a6606e170af7/main/1798683170387-buurddvaky.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-17bf-7895-9af9-5eeb0fb3855d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-7380-8c6f-a6606e170af7/main/1798683170371-xc1nym096w.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2c9df-1863-73db-9b2e-978d1f5894e5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a29c56-7fe2-7380-8c6f-a6606e170af7/main/1798683170396-p6k18ga07x.webp",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      }
+    ],
     "refundPolicies": [
       {
         "refundProcessingDays": 10,
@@ -130,7 +402,7 @@
           {
             "id": "01a2a1cf-226c-7181-a9c8-fe79896e1e87",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/23/XWfhIyZ017dU.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -140,7 +412,7 @@
           {
             "id": "01a2a1cf-227a-73e1-9a62-d9fbba2b0953",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/23/VTxPtcMkZb6X.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -148,7 +420,7 @@
           {
             "id": "01a2a1cf-227a-763e-b542-5956dcbd0191",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/23/v4nS1lEV3aeo.jpg",
-            "sortOrder": 4,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -156,7 +428,7 @@
           {
             "id": "01a2a1cf-227a-7798-925d-6cf60f6eb2cc",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/23/YZVB9QfAMIsL.jpg",
-            "sortOrder": 5,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -164,7 +436,7 @@
           {
             "id": "01a2a1cf-227a-7803-9cc7-c877ac45a348",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/23/gVzl751GmWjc.jpg",
-            "sortOrder": 6,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -172,7 +444,7 @@
           {
             "id": "01a2a1cf-227a-7864-aa55-6374605d8716",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/23/wSRsEIHT3Aiy.jpg",
-            "sortOrder": 7,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -180,7 +452,7 @@
           {
             "id": "01a2a1cf-227a-78b9-a37e-be90fe9c2a45",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/23/Gvx74C6zLMdV.jpg",
-            "sortOrder": 8,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -188,7 +460,7 @@
           {
             "id": "01a2a1cf-227a-7951-b6d9-6b1a642d0a50",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/23/kV0wKbg7SEeW.jpg",
-            "sortOrder": 9,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
